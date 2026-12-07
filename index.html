@@ -65,8 +65,8 @@
 
   <div class="project">
     <h3><span class="status done">Completed</span>Did California&rsquo;s Prop 47 close retail stores?</h3>
-    <p>Prop 47 (2014) raised California&rsquo;s felony theft threshold from $400 to $950, and headlines blamed it for a wave of retail closures. Using Census Business Dynamics Statistics and a synthetic control built from 13 states that did not change their theft laws, we found retail establishment exit rates rose about 0.5&ndash;0.75 percentage points above synthetic California from 2015 to 2019, roughly 500&ndash;700 extra closures a year. Placebo tests put California near the top of the distribution but not at the extreme, so the evidence for an effect is suggestive, and the effect is small next to the headlines. With Jacob DeGraw and Dean Shepherd, BYU ECON 398.</p>
-    <div class="meta">Synthetic control · placebo inference · Stata · Python (FRED API)</div>
+    <p>Prop 47 (2014) raised California&rsquo;s felony theft threshold from $400 to $950, and headlines blamed it for a wave of retail closures. We built a synthetic California from states that had not changed their theft laws and compared retail establishment exit rates using Census Business Dynamics Statistics. Revisiting the analysis in 2026, I corrected the donor pool (three donor states later changed their own thresholds) and the predictor definitions, and added permutation inference. The corrected estimates put California about 0.2&ndash;0.3 percentage points above its synthetic, with permutation p-values of 0.2 or higher in every specification: no statistically detectable increase in closures. With Jacob DeGraw and Dean Shepherd, BYU ECON 398.</p>
+    <div class="meta">Synthetic control · permutation inference · Stata · Python</div>
   </div>
 
   <div class="project">
